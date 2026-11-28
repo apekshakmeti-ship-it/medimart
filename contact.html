@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact the Brightboard team.">
+  <title>Contact | Brightboard</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="34" height="34">Brightboard</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="btn" href="contact.html">Start free</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap page-title">
+      <h1>Contact us</h1>
+      <p class="lead">Tell us about your team and we will reply within two working days.</p>
+    </div>
+    <div class="wrap">
+      <form action="thanks.html" method="get">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required minlength="3" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="email">Work email</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="topic">I am interested in</label>
+          <select id="topic" name="topic">
+            <option>Free plan</option>
+            <option>Team plan</option>
+            <option>Business plan</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required minlength="10"></textarea>
+        </div>
+        <div class="field check">
+          <label for="agree"><input type="checkbox" id="agree" name="agree" required> I agree to be contacted about Brightboard.</label>
+        </div>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Brightboard. All rights reserved.</p>
+      <p><a href="index.html">Home</a><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a><a href="https://pages.github.com/" target="_blank" rel="noopener">Hosted on GitHub Pages</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
