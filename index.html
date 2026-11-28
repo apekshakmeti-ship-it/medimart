@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediMart | Everyday Healthcare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="#home" aria-label="MediMart home">
+            <span class="logo-mark">✚</span>
+            <span>Medi<span>Mart</span></span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="#home">Home</a>
+            <a href="#medicines">Medicines</a>
+        </nav>
+
+        <button class="cart-button" id="open-cart" type="button">
+            <span aria-hidden="true">🛒</span> Cart
+            <span class="cart-count" id="cart-count">0</span>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">YOUR EVERYDAY HEALTHCARE STORE</p>
+                <h1>Healthcare essentials,<br><span>made simple.</span></h1>
+                <p class="hero-description">
+                    Browse everyday wellness and first-aid products in one simple place.
+                </p>
+                <a class="primary-button" href="#medicines">Explore products <span>→</span></a>
+                <p class="demo-note">Student project demonstration · No real orders or payments</p>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="art-circle"></div>
+                <div class="medical-card">
+                    <div class="medical-cross">✚</div>
+                    <strong>Care starts<br>with the basics.</strong>
+                    <span>Simple. Clear. Convenient.</span>
+                </div>
+                <div class="floating-pill">✦ Everyday care</div>
+            </div>
+        </section>
+
+        <section class="shop-section section-wrap" id="medicines">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">THE MEDIMART COLLECTION</p>
+                    <h2>Browse products</h2>
+                    <p class="section-subtitle">Find the everyday essentials you're looking for.</p>
+                </div>
+                <div class="product-total"><strong id="product-total">9</strong>  products</div>
+            </div>
+
+            <div class="shop-tools">
+                <label class="search-box">
+                    <span aria-hidden="true">⌕</span>
+                    <input type="search" id="search-input" placeholder="Search products..." aria-label="Search products">
+                </label>
+                <div class="category-filters" id="category-filters" aria-label="Product categories">
+                    <button class="filter-button active" data-category="All" type="button">All</button>
+                    <button class="filter-button" data-category="Wellness" type="button">Wellness</button>
+                    <button class="filter-button" data-category="First Aid" type="button">First Aid</button>
+                    <button class="filter-button" data-category="Care Essentials" type="button">Care Essentials</button>
+                </div>
+            </div>
+
+            <div class="product-grid" id="product-grid"></div>
+            <p class="empty-message hidden" id="empty-message">No products found. Try another search.</p>
+        </section>
+
+       
+    </main>
+
+    <footer class="site-footer">
+        <a class="logo footer-logo" href="#home"><span class="logo-mark">✚</span><span>Medi<span>Mart</span></span></a>
+        <span>©MediMart</span>
+    </footer>
+
+    <!-- Cart panel -->
+    <div class="overlay hidden" id="cart-overlay"></div>
+    <aside class="cart-panel" id="cart-panel" aria-label="Shopping cart" aria-hidden="true">
+        <div class="panel-heading">
+            <div>
+                <p class="eyebrow">YOUR SELECTION</p>
+                <h2>Your cart</h2>
+            </div>
+            <button class="icon-button" id="close-cart" type="button" aria-label="Close cart">×</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-bottom">
+            <div class="cart-total-row"><span>Total</span><strong id="cart-total">₹0</strong></div>
+            <button class="primary-button full-button" id="checkout-button" type="button">Continue to checkout →</button>
+        
+        </div>
+    </aside>
+
+    <!-- Checkout modal -->
+    <div class="modal-backdrop hidden" id="checkout-modal">
+        <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+            <div class="panel-heading">
+                <div>
+                    <p class="eyebrow">ALMOST THERE</p>
+                    <h2 id="checkout-title">checkout</h2>
+                </div>
+                <button class="icon-button" id="close-checkout" type="button" aria-label="Close checkout">×</button>
+            </div>
+            <p class="form-intro">Enter sample details to see how checkout works. Please do not enter real personal information.</p>
+            <form id="checkout-form">
+                <label>Full name
+                    <input type="text" id="customer-name" placeholder="e.g. Saksham Kumar" required>
+                </label>
+                <label>Phone number
+                    <input type="tel" id="customer-phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required>
+                </label>
+                <label>Delivery address
+                    <textarea id="customer-address" rows="3" placeholder="House number, street and area" required></textarea>
+                </label>
+                <div class="form-row">
+                    <label>City
+                        <input type="text" id="customer-city" placeholder="City" required>
+                    </label>
+                    <label>PIN code
+                        <input type="text" id="customer-pin" placeholder="6-digit PIN" pattern="[0-9]{6}" maxlength="6" required>
+                    </label>
+                </div>
+                <div class="checkout-summary">
+                    <span>Order total</span>
+                    <strong id="checkout-total">₹0</strong>
+                </div>
+                <button class="primary-button full-button" type="submit">Place order</button>
+            </form>
+        </section>
+    </div>
+
+    <!-- Order confirmation -->
+    <div class="modal-backdrop hidden" id="success-modal">
+        <section class="success-modal" role="dialog" aria-modal="true" aria-labelledby="success-title">
+            <div class="success-icon">✓</div>
+            <p class="eyebrow"> CHECKOUT COMPLETE</p>
+            <h2 id="success-title">Order placed successfully!</h2>
+            <p class="success-description">Your sample order has been recorded on this page.</p>
+            <div class="order-number">Order ID <strong id="order-id">MM-0001</strong></div>
+            <p class="demo-warning">.</p>
+            <button class="primary-button full-button" id="continue-shopping" type="button">Continue shopping</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
