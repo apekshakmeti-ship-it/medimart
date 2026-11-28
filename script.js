@@ -2,15 +2,15 @@
 
 // Product details are stored in an array of objects.
 const products = [
-    { id: 1, name: "Hand Sanitizer", category: "Care Essentials", price: 80, image: "images/hand-sanitizer.jpg", description: "Himalaya PureHands, 100 ml." },
-    { id: 2, name: "Digital Thermometer", category: "Care Essentials", price: 150, image: "images/digital-thermometer.jpg", description: "Dr Trust digital thermometer." },
-    { id: 3, name: "Hot Water Bag", category: "Care Essentials", price: 180, image: "images/hot-water-bag.jpg", description: "Rubber bag for warm compresses." },
-    { id: 4, name: "Moov", category: "Care Essentials", price: 60, image: "images/moov.jpg", description: "Pain relief ointment." },
-    { id: 5, name: "Benadryl Cough Syrup", category: "Wellness", price: 45, image: "images/benadryl.jpg", description: "Benadryl DR for dry cough, 100 ml." },
-    { id: 6, name: "Tata 1mg Vitamin C+", category: "Wellness", price: 120, image: "images/vitamin-c.jpg", description: "Chewable tablets with Vitamin D3 and Zinc." },
-    { id: 7, name: "Soframycin Skin Cream", category: "First Aid", price: 65, image: "images/soframycin.jpg", description: "Antiseptic cream, 30 g." },
-    { id: 8, name: "Face Mask", category: "Care Essentials", price: 50, image: "images/face-mask.jpg", description: "Pleated mask with ear loops." },
-    { id: 9, name: "Zandu Balm", category: "Care Essentials", price: 60, image: "images/zandu-balm.jpg", description: "Balm for headache and body ache." }
+    { id: 1, name: "Hand Sanitizer", category: "Care Essentials", price: 80, image: "hand-sanitizer.jpg", description: "Himalaya PureHands, 100 ml." },
+    { id: 2, name: "Digital Thermometer", category: "Care Essentials", price: 150, image: "digital-thermometer.jpg", description: "Dr Trust digital thermometer." },
+    { id: 3, name: "Hot Water Bag", category: "Care Essentials", price: 180, image: "hot-water-bag.jpg", description: "Rubber bag for warm compresses." },
+    { id: 4, name: "Moov", category: "Care Essentials", price: 60, image: "moov.jpg", description: "Pain relief ointment." },
+    { id: 5, name: "Benadryl Cough Syrup", category: "Wellness", price: 45, image: "benadryl.jpg", description: "Benadryl DR for dry cough, 100 ml." },
+    { id: 6, name: "Tata 1mg Vitamin C+", category: "Wellness", price: 120, image: "vitamin-c.jpg", description: "Chewable tablets with Vitamin D3 and Zinc." },
+    { id: 7, name: "Soframycin Skin Cream", category: "First Aid", price: 65, image: "soframycin.jpg", description: "Antiseptic cream, 30 g." },
+    { id: 8, name: "Face Mask", category: "Care Essentials", price: 50, image: "face-mask.jpg", description: "Pleated mask with ear loops." },
+    { id: 9, name: "Zandu Balm", category: "Care Essentials", price: 60, image: "zandu-balm.jpg", description: "Balm for headache and body ache." }
 ];
 
 // The cart array stores the products selected by the user.
